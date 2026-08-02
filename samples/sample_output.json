@@ -1,10 +1,9 @@
 {
   "summary": [
     "The new onboarding flow design is complete and will move to development next week",
-    "The annual discount banner on the pricing page has been removed due to user confusion",
-    "An open checkout bug from the last sprint needs to be addressed",
-    "Rahul will hand off the finalized onboarding flow designs to Dev by August 5th",
-    "Meera will investigate the checkout bug with the aim to resolve it by the end of the week"
+    "The annual discount banner has been removed from the pricing page due to user confusion",
+    "The checkout bug from the last sprint still needs to be addressed",
+    "A user interview round for onboarding flow feedback was suggested but will be revisited in the next meeting"
   ],
   "action_items": [
     {
@@ -13,12 +12,12 @@
       "due_date": "2026-08-05"
     },
     {
-      "task": "Implement the new onboarding flow",
+      "task": "Start implementation of onboarding flow",
       "owner": "Dev",
       "due_date": null
     },
     {
-      "task": "Investigate and resolve the checkout bug",
+      "task": "Look into the checkout bug",
       "owner": "Meera",
       "due_date": null
     }
