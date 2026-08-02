@@ -146,3 +146,15 @@ tabulate
 =======
 # meeting-notes-agent
 >>>>>>> 3b541e253fb47febc9777d1275953ebb05474e13
+
+## Agent Loop
+
+This agent follows the standard Input → Think → Act → Output cycle:
+
+1. **Input** — user provides a transcript file path (`--loop` mode) or a single file via `--input`
+2. **Fetch** — the transcript text is loaded from disk
+3. **Think** — the transcript + system prompt is sent to the Claude API
+4. **Act/Receive** — the model's JSON response is parsed
+5. **Output** — summary and action items are printed to console
+6. **Save** — the structured result is written to a `.json` file
+7. **Loop** — in `--loop` mode, the cycle repeats for the next transcript until the user exits
