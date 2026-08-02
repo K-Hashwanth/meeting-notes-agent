@@ -1,0 +1,29 @@
+Meeting: Weekly Product Sync
+Date: 2026-08-01
+Attendees: Priya, Rahul, Meera, Dev
+
+Priya: Let's kick off. First topic — the new onboarding flow. Rahul, where are we?
+
+Rahul: The Figma designs are done. I think we should move to development next week.
+
+Priya: Agreed. Rahul, can you finalize the designs and hand them off to Dev by Wednesday, August 5th?
+
+Rahul: Yes, I'll have them ready by then.
+
+Dev: Sounds good, I'll start implementation once I get the handoff.
+
+Meera: Quick note on the pricing page — we decided to remove the annual discount banner since it was confusing users in the last test.
+
+Priya: Right, that's confirmed. No action needed there, just documenting the decision.
+
+Dev: I also wanted to flag that the checkout bug from last sprint is still open. Someone needs to own that.
+
+Priya: Let's have Meera take it. Meera, can you look into the checkout bug this week?
+
+Meera: Sure, I'll dig into it, no fixed deadline but I'll aim for end of week.
+
+Rahul: One more thing — we should schedule a user interview round for the onboarding flow feedback.
+
+Priya: Good idea, but let's revisit that in next week's meeting since we don't have a clear owner yet.
+
+Priya: Alright, I think that covers everything. Thanks all.

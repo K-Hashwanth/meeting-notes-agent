@@ -1,0 +1,14 @@
+# Environment variables (NEVER commit real keys)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
